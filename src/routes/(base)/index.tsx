@@ -26,6 +26,7 @@ const HomePage = () => {
   return (
     <>
       <Meta description="My personal website." />
+      <WipAlert />
       <section class="w-full flex flex-col items-center text-center px-6 mt-auto">
         <Keymaster>
           <PageAvatar class="h-full w-full backface-hidden absolute inset-0" data-motion="image">
@@ -57,16 +58,6 @@ const HomePage = () => {
             ))}
           </div>
         </div>
-        <div class="flex flex-col items-center gap-2 mt-12" data-motion="heading">
-          <div class="w-full flex gap-2">
-            <div class="h-px grow bg-warning/20 my-auto" />
-            <TablerBarrierBlock class="text-2xl text-warning" />
-            <div class="h-px grow bg-warning/20 my-auto" />
-          </div>
-          <p class="text-warning text-sm text-balance">
-            Heads up: the website is still a WIP. I hope you enjoy it anyways!
-          </p>
-        </div>
       </section>
       <section class="grid md:grid-cols-2 gap-6 py-20 mb-auto">
         {pages.items
@@ -90,6 +81,41 @@ const HomePage = () => {
           ))}
       </section>
     </>
+  )
+}
+
+const WipAlert = () => {
+  onMount(() => {
+    animate([
+      [
+        `[data-motion="wip"]`,
+        { opacity: 1, scale: [1.2, 1], filter: ["blur(3px)", "blur(0)"] },
+        { duration: 0.3, delay: 1.2, ease: "easeIn" },
+      ],
+    ])
+  })
+
+  return (
+    <div class="flex absolute top-0 inset-x-0 group-data-scroll-lock/body:right-(--scrollbar-width) pointer-events-none">
+      <div class="container relative mx-auto">
+        <div class="absolute top-6 left-6 lg:top-12 lg:left-12 -rotate-1 pointer-events-auto">
+          <div
+            class="flex flex-col items-center gap-2 px-4 pt-2.5 pb-4 bg-warning/5 rounded-xl border border-warning/20"
+            data-motion="wip"
+          >
+            <div class="w-full flex gap-3">
+              <div class="h-px grow bg-warning/20 my-auto" />
+              <TablerBarrierBlock class="text-2xl text-warning" />
+              <div class="h-px grow bg-warning/20 my-auto" />
+            </div>
+            <p class="text-warning text-sm text-center">
+              Heads up: the website is still a WIP. <br />
+              I hope you enjoy it anyways!
+            </p>
+          </div>
+        </div>
+      </div>
+    </div>
   )
 }
 
