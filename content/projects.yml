@@ -68,7 +68,7 @@ categories:
         description: Tech website with news, reviews and a forum on PC hardware and gaming peripherals.
         links:
           - type: website
-            url: https://nexthardware.com
+            url: https://www.nexthardware.com
         iconUrl: /img-remote/projects/nexthardware.png
 
       # - name: MoreThanTech Deals
@@ -196,4 +196,8 @@ categories:
         links:
           - type: code
             url: https://github.com/gtumedei/vscode-orca-theme
+          - type: website
+            url: https://marketplace.visualstudio.com/items?itemName=gtumedei.orca-theme
+          - type: website
+            url: https://open-vsx.org/extension/gtumedei/orca-theme
         iconUrl: /img-remote/projects/vscode-orca-theme.png

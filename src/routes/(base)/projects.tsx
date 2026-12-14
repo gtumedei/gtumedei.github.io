@@ -153,7 +153,7 @@ const ProjectItem: Component<{ project: Project }> = (props) => {
         </div>
         <h3 class="text-lg font-medium mb-3">{props.project.name}</h3>
         <p class="md:text-sm text-on-base/70 tall-lines mb-4">{props.project.description}</p>
-        <p class="min-w-0 inline-flex items-center gap-3 md:text-sm font-medium text-on-base/50 group-hover:text-accent group-active:text-accent transition-colors pr-8">
+        <p class="min-w-0 inline-flex items-center gap-3 md:text-sm font-medium text-on-base/50 group-hover:text-accent group-active:text-accent transition-colors pr-8 mt-auto">
           <TablerLink class="shrink-0" />
           <span class="truncate">{getHostname(mainUrl())}</span>
         </p>
